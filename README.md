@@ -1,4 +1,4 @@
-## Hi there 👋
+## Jordan Thai's User Guide 👋
 
 <!--
 **jordanthaicyber/jordanthaicyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
