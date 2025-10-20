@@ -1,6 +1,6 @@
 ## Jordan Thai's User Guide 👋
 
-<!--
+
 **jordanthaicyber/jordanthaicyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -32,4 +32,4 @@ I really enjoy talking to people. I believe in having genuine bonds with my peer
 What do I not have patience for:
 I have a lot of patience, just treat me with respect and I'm happy :)
 
--->
+
